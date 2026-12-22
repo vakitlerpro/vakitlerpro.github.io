@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vakitler Pro — Legal</title>
+    <meta name="description" content="Official legal documents for Vakitler Pro (com.vakitlerpro) by Hastürk Software.">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="lang-en">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="./">Vakitler Pro</a>
+            <div class="nav-group">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-set-lang="tr">TR</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div data-lang-block="en">
+            <h1>Vakitler Pro</h1>
+            <p class="muted">Official legal documents and support information for <code>com.vakitlerpro</code>, published by <strong>Hastürk Software</strong>.</p>
+            <ul class="doc-list">
+                <li><a href="./privacy-policy/">Privacy Policy</a><br><span class="muted">How permissions, data, and third-party services are handled.</span></li>
+                <li><a href="./terms/">Terms of Service</a><br><span class="muted">Usage terms, disclaimers, and intellectual property.</span></li>
+                <li><a href="./delete-account/">Account &amp; Data Deletion</a><br><span class="muted">How to clear local data or request account deletion.</span></li>
+                <li><a href="https://play.google.com/store/apps/details?id=com.vakitlerpro" target="_blank" rel="noopener">Google Play Store</a><br><span class="muted">Package ID: <code>com.vakitlerpro</code></span></li>
+            </ul>
+            <p class="muted" style="margin-top: 24px;">Contact: <a href="mailto:mustafahasturk@protonmail.com">mustafahasturk@protonmail.com</a></p>
+        </div>
+
+        <div data-lang-block="tr">
+            <h1>Vakitler Pro</h1>
+            <p class="muted"><strong>Hastürk Software</strong> tarafından yayınlanan <code>com.vakitlerpro</code> uygulaması için resmi yasal belgeler ve iletişim bilgileri.</p>
+            <ul class="doc-list">
+                <li><a href="./privacy-policy/">Gizlilik Politikası</a><br><span class="muted">İzinler, veriler ve üçüncü taraf servislerin kullanımı.</span></li>
+                <li><a href="./terms/">Kullanım Koşulları</a><br><span class="muted">Kullanım şartları, sorumluluk reddi ve fikri mülkiyet.</span></li>
+                <li><a href="./delete-account/">Hesap ve Veri Silme</a><br><span class="muted">Yerel verileri temizleme veya hesap silme talebi.</span></li>
+                <li><a href="https://play.google.com/store/apps/details?id=com.vakitlerpro" target="_blank" rel="noopener">Google Play Store</a><br><span class="muted">Paket adı: <code>com.vakitlerpro</code></span></li>
+            </ul>
+            <p class="muted" style="margin-top: 24px;">İletişim: <a href="mailto:mustafahasturk@protonmail.com">mustafahasturk@protonmail.com</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>&copy; 2026 Hastürk Software</div>
+            <div><code>com.vakitlerpro</code></div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var KEY = "vakitlerpro_lang";
+            function apply(lang) {
+                var valid = lang === "tr" ? "tr" : "en";
+                document.body.classList.remove("lang-en", "lang-tr");
+                document.body.classList.add("lang-" + valid);
+                document.documentElement.lang = valid;
+                document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+                    btn.classList.toggle("active", btn.getAttribute("data-set-lang") === valid);
+                });
+            }
+            var params = new URLSearchParams(window.location.search);
+            var initial = params.get("lang") || localStorage.getItem(KEY) || ((navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en");
+            apply(initial);
+            document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var lang = btn.getAttribute("data-set-lang");
+                    localStorage.setItem(KEY, lang);
+                    apply(lang);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

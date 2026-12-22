@@ -1,0 +1,3 @@
+# Place your real AdMob publisher ID line below once your AdMob account is active.
+# Format:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,251 @@
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+    --muted: #555555;
+    --border: #e5e5e5;
+    --link: #0f5132;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0f0f0f;
+        --text: #f0f0f0;
+        --muted: #a3a3a3;
+        --border: #262626;
+        --link: #5eead4;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.site-header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 32px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-mark {
+    display: none;
+}
+
+.nav-group {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+    font-size: 0.9rem;
+}
+
+.nav-links a {
+    color: var(--muted);
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: var(--text);
+}
+
+.lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.lang-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.lang-btn.active {
+    background: var(--text);
+    color: var(--bg);
+}
+
+h1 {
+    font-size: 1.55rem;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-top: 26px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+ul, ol {
+    padding-left: 20px;
+    margin-bottom: 14px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.88em;
+    background: rgba(127, 127, 127, 0.12);
+    padding: 1px 5px;
+    border-radius: 3px;
+}
+
+.doc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.doc-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.doc-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 0;
+}
+
+.doc-list a {
+    font-weight: 600;
+}
+
+.callout {
+    border-left: 3px solid var(--border);
+    padding: 10px 14px;
+    margin: 16px 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin: 12px 0 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+}
+
+th {
+    font-weight: 600;
+}
+
+.site-footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: var(--muted);
+}
+
+[data-lang-block] {
+    display: none;
+}
+
+body.lang-en [data-lang-block="en"],
+body.lang-tr [data-lang-block="tr"] {
+    display: block;
+}
+
+body.lang-en span[data-lang-block="en"],
+body.lang-tr span[data-lang-block="tr"],
+body.lang-en a[data-lang-block="en"],
+body.lang-tr a[data-lang-block="tr"] {
+    display: inline;
+}

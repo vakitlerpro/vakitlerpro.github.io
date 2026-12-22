@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Vakitler Pro | Hastürk Software</title>
+    <meta name="description" content="Official Privacy Policy for Vakitler Pro (com.vakitlerpro), developed by Hastürk Software.">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="lang-en">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../">
+                <span class="brand-mark">V</span>
+                <span>Vakitler Pro</span>
+            </a>
+            <div class="nav-group">
+                <nav class="nav-links">
+                    <a href="../"><span data-lang-block="en">Overview</span><span data-lang-block="tr">Genel Bakış</span></a>
+                    <a href="../privacy-policy/" class="active"><span data-lang-block="en">Privacy</span><span data-lang-block="tr">Gizlilik</span></a>
+                    <a href="../terms/"><span data-lang-block="en">Terms</span><span data-lang-block="tr">Koşullar</span></a>
+                    <a href="../delete-account/"><span data-lang-block="en">Delete Account</span><span data-lang-block="tr">Hesap Silme</span></a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-set-lang="tr">TR</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="doc">
+            <div data-lang-block="en">
+                <h1>Privacy Policy</h1>
+                <div class="doc-meta">
+                    <span><strong>App:</strong> Vakitler Pro (<code>com.vakitlerpro</code>)</span>
+                    <span><strong>Developer:</strong> Hastürk Software</span>
+                    <span><strong>Last updated:</strong> December 23, 2026</span>
+                </div>
+
+                <p>
+                    This Privacy Policy explains how <strong>Hastürk Software</strong> (“we”, “us”, or “our”) collects,
+                    uses, stores, and protects information when you use the <strong>Vakitler Pro</strong> mobile
+                    application (package name: <code>com.vakitlerpro</code>) and related official web pages.
+                </p>
+
+                <h2>1. Information We Collect and Process</h2>
+                <ul>
+                    <li><strong>Location Data (Approximate &amp; Precise):</strong> When you grant location permission,
+                        your coordinates are used to calculate accurate prayer times, determine the Qibla direction, and
+                        display nearby mosques on the map. You may also select your city manually without granting GPS
+                        permission.</li>
+                    <li><strong>Camera Access (Optional):</strong> The camera permission is used solely for the live
+                        camera-assisted Qibla compass feature. Camera frames are processed locally on your device in
+                        real time and are never recorded, stored, or uploaded.</li>
+                    <li><strong>Local App Data:</strong> Preferences (language, theme, notification sounds, calculation
+                        settings) and personal tracking records (dhikr counts, qaza logs, reading progress, streaks,
+                        saved bookmarks) are stored locally on your device using Android Room and DataStore.</li>
+                    <li><strong>Optional Account &amp; Community Features:</strong> Core prayer and Quran features work
+                        without an account. If you choose to register or use social/community features (such as profile,
+                        friends, fellowship, or chat), information you voluntarily submit (e.g., email address, display
+                        name, avatar, or messages) may be processed to provide those features.</li>
+                    <li><strong>Advertising &amp; Device Identifiers:</strong> The app displays ads through
+                        <strong>Google AdMob</strong>. AdMob and its partners may collect device identifiers (such as
+                        the Android Advertising ID), IP address, app interaction events, and diagnostic data to serve
+                        and measure ads in accordance with Google’s policies and your consent settings.</li>
+                    <li><strong>Diagnostics &amp; Network Data:</strong> When the app fetches prayer times, Quran
+                        content, maps, or nearby mosque data from external services, standard HTTP request metadata
+                        (such as IP address and user agent) is processed by those services strictly to fulfill the
+                        request.</li>
+                </ul>
+
+                <h2>2. Android Permissions Used</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Permission</th>
+                                <th>Purpose</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td>
+                                <td>Prayer time calculation, Qibla direction, and nearby mosque search.</td>
+                            </tr>
+                            <tr>
+                                <td><code>CAMERA</code> (optional)</td>
+                                <td>Live AR/camera-assisted Qibla compass overlay. Processed strictly on-device.</td>
+                            </tr>
+                            <tr>
+                                <td><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>, <code>SYSTEM_ALERT_WINDOW</code></td>
+                                <td>Delivering timely prayer time reminders and adhan alarms, including after device restarts.</td>
+                            </tr>
+                            <tr>
+                                <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>FOREGROUND_SERVICE_ALARM</code></td>
+                                <td>Background Quran/radio audio playback and reliable alarm playback.</td>
+                            </tr>
+                            <tr>
+                                <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+                                <td>Fetching prayer times, Quran/audio content, maps, mosque locations, and ads.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Third-Party Services &amp; Data Sources</h2>
+                <p>Vakitler Pro integrates with the following third-party SDKs and external content/API providers:</p>
+                <ul>
+                    <li><strong>Google AdMob</strong> (Advertising): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                    <li><strong>Google Play Services (Location, Maps, In-App Updates)</strong>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                    <li><strong>Content &amp; Data APIs:</strong> <code>diyanet.gov.tr</code>, <code>alquran.cloud</code>, <code>overpass-api.de</code> (OpenStreetMap), <code>jsdelivr.net</code>, and <code>vakitler.vercel.app</code>.</li>
+                </ul>
+                <p>Each third-party provider processes data under its own privacy policy. We do not sell your personal information.</p>
+
+                <h2>4. Security &amp; Encryption</h2>
+                <p>
+                    All network traffic within Vakitler Pro is restricted to encrypted HTTPS connections
+                    (<code>cleartextTrafficPermitted="false"</code>). We apply reasonable technical and organizational
+                    measures to protect data under our control, though no method of electronic transmission or storage
+                    is 100% secure.
+                </p>
+
+                <h2>5. Data Retention &amp; Deletion</h2>
+                <p>
+                    Local data remains on your device until you clear app storage or uninstall the app. If you have
+                    created an optional account and wish to delete your account and associated personal data, please
+                    follow the instructions on our <a href="../delete-account/">Account &amp; Data Deletion</a> page or
+                    email us directly.
+                </p>
+
+                <h2>6. Children’s Privacy</h2>
+                <p>
+                    Vakitler Pro is intended for a general audience and does not knowingly collect personal information
+                    from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child
+                    has provided personal information to us, please contact us so we can remove it.
+                </p>
+
+                <h2>7. Your Privacy Rights</h2>
+                <p>
+                    Depending on your location (including under GDPR, UK GDPR, CCPA, and Turkish Law No. 6698 — KVKK),
+                    you may have the right to access, correct, export, or delete your personal data, and to withdraw
+                    consent (for example, revoking location, camera, or notification permissions in Android settings, or
+                    resetting/disabling ad personalization in Google settings).
+                </p>
+
+                <h2>8. Changes to This Policy</h2>
+                <p>
+                    We may update this Privacy Policy from time to time to reflect app updates or legal requirements.
+                    Updated versions will be published on this page with a revised “Last updated” date.
+                </p>
+
+                <h2>9. Contact Us</h2>
+                <p>
+                    If you have any questions or privacy requests, please contact:<br>
+                    <strong>Hastürk Software</strong><br>
+                    Email: <a href="mailto:mustafahasturk@protonmail.com">mustafahasturk@protonmail.com</a>
+                </p>
+            </div>
+
+            <div data-lang-block="tr">
+                <h1>Gizlilik Politikası</h1>
+                <div class="doc-meta">
+                    <span><strong>Uygulama:</strong> Vakitler Pro (<code>com.vakitlerpro</code>)</span>
+                    <span><strong>Geliştirici:</strong> Hastürk Software</span>
+                    <span><strong>Son güncelleme:</strong> 23 Aralık 2026</span>
+                </div>
+
+                <p>
+                    İşbu Gizlilik Politikası, <strong>Hastürk Software</strong> tarafından geliştirilen
+                    <strong>Vakitler Pro</strong> mobil uygulamasını (paket adı: <code>com.vakitlerpro</code>) ve ilgili
+                    resmi web sayfalarını kullandığınızda verilerinizin nasıl işlendiğini, saklandığını ve korunduğunu
+                    açıklar.
+                </p>
+
+                <h2>1. Toplanan ve İşlenen Bilgiler</h2>
+                <ul>
+                    <li><strong>Konum Bilgisi (Yaklaşık ve Hassas):</strong> Konum izni verdiğinizde koordinatlarınız;
+                        namaz vakitlerinin hesaplanması, kıble yönünün bulunması ve haritada yakındaki camilerin
+                        gösterilmesi amacıyla kullanılır. GPS izni vermeden de şehrinizi manuel olarak seçebilirsiniz.</li>
+                    <li><strong>Kamera Erişimi (İsteğe Bağlı):</strong> Kamera izni yalnızca canlı kamera destekli
+                        kıble pusulası özelliğinde kullanılır. Görüntüler yalnızca cihazınızda anlık olarak işlenir;
+                        kaydedilmez, saklanmaz veya herhangi bir sunucuya gönderilmez.</li>
+                    <li><strong>Cihaz İçi Uygulama Verileri:</strong> Tercihleriniz (dil, tema, bildirim sesleri,
+                        hesaplama ayarları) ve kişisel takip kayıtlarınız (zikir, kaza, okuma ilerlemesi, seri/streak,
+                        yer imleri) Android Room ve DataStore kullanılarak cihazınızda yerel olarak saklanır.</li>
+                    <li><strong>İsteğe Bağlı Hesap ve Topluluk Özellikleri:</strong> Namaz vakitleri ve Kur’an gibi
+                        temel özellikler hesap açmadan kullanılabilir. Profil, arkadaşlık, sohbet veya topluluk
+                        özelliklerini kullanmayı tercih ederseniz paylaştığınız bilgiler (ör. e-posta, görünen ad,
+                        avatar veya mesajlar) bu hizmetleri sunmak için işlenir.</li>
+                    <li><strong>Reklam ve Cihaz Tanımlayıcıları:</strong> Uygulama, <strong>Google AdMob</strong>
+                        aracılığıyla reklam gösterir. AdMob ve iş ortakları; Google politikaları ve rıza tercihleriniz
+                        kapsamında reklam sunumu ve ölçümü için Android Reklam Kimliği, IP adresi, etkileşim ve tanılama
+                        verilerini işleyebilir.</li>
+                    <li><strong>Ağ ve Tanılama Verileri:</strong> Uygulama harici servislerden namaz vakti, Kur’an,
+                        harita veya cami verisi çekerken standart HTTPS istek meta verileri (ör. IP adresi) yalnızca
+                        isteğin karşılanması amacıyla ilgili servislerce işlenir.</li>
+                </ul>
+
+                <h2>2. Kullanılan Android İzinleri</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>İzin</th>
+                                <th>Kullanım Amacı</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td>
+                                <td>Namaz vakti hesaplama, kıble yönü ve yakındaki camileri bulma.</td>
+                            </tr>
+                            <tr>
+                                <td><code>CAMERA</code> (isteğe bağlı)</td>
+                                <td>Kamera destekli kıble pusulası. Görüntüler yalnızca cihaz içinde işlenir.</td>
+                            </tr>
+                            <tr>
+                                <td><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>, <code>SYSTEM_ALERT_WINDOW</code></td>
+                                <td>Cihaz yeniden başlatılsa bile namaz vakti hatırlatmalarının ve ezan alarmlarının zamanında çalışması.</td>
+                            </tr>
+                            <tr>
+                                <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>FOREGROUND_SERVICE_ALARM</code></td>
+                                <td>Arka planda Kur’an/radyo dinleme ve güvenilir ezan alarmı çalma.</td>
+                            </tr>
+                            <tr>
+                                <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+                                <td>Namaz vakitleri, Kur’an/ses içeriği, harita, cami verileri ve reklamların yüklenmesi.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Üçüncü Taraf Hizmetler ve Veri Kaynakları</h2>
+                <ul>
+                    <li><strong>Google AdMob</strong> (Reklam): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
+                    <li><strong>Google Play Hizmetleri (Konum, Haritalar, Uygulama İçi Güncellemeler)</strong>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
+                    <li><strong>İçerik ve Veri Kaynakları:</strong> <code>diyanet.gov.tr</code>, <code>alquran.cloud</code>, <code>overpass-api.de</code> (OpenStreetMap), <code>jsdelivr.net</code> ve <code>vakitler.vercel.app</code>.</li>
+                </ul>
+                <p>Üçüncü taraf sağlayıcılar verileri kendi gizlilik politikalarına göre işler. Kişisel verilerinizi satmayız.</p>
+
+                <h2>4. Güvenlik ve Şifreleme</h2>
+                <p>
+                    Vakitler Pro içindeki tüm ağ trafiği şifreli HTTPS bağlantılarıyla sınırlandırılmıştır
+                    (<code>cleartextTrafficPermitted="false"</code>). Kontrolümüz altındaki verileri korumak için
+                    uygun teknik ve idari tedbirler uygularız.
+                </p>
+
+                <h2>5. Veri Saklama ve Silme</h2>
+                <p>
+                    Yerel verileriniz, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar cihazınızda
+                    kalır. İsteğe bağlı bir hesap oluşturduysanız hesabınızın ve ilişkili verilerinizin silinmesi için
+                    <a href="../delete-account/">Hesap ve Veri Silme</a> sayfamızdaki adımları takip edebilir veya
+                    doğrudan e-posta ile başvurabilirsiniz.
+                </p>
+
+                <h2>6. Çocukların Gizliliği</h2>
+                <p>
+                    Vakitler Pro genel kullanıcı kitlesine yöneliktir ve 13 yaşından küçük çocuklardan bilerek kişisel
+                    veri toplamaz. Bir çocuğa ait kişisel veri paylaşıldığını düşünüyorsanız silinmesi için bizimle
+                    iletişime geçebilirsiniz.
+                </p>
+
+                <h2>7. Haklarınız (KVKK ve GDPR Kapsamında)</h2>
+                <p>
+                    6698 sayılı KVKK ve yürürlükteki uluslararası veri koruma mevzuatı uyarınca verilerinize erişme,
+                    düzeltme, silinmesini talep etme ve verdiğiniz izinleri (Android ayarlarından konum/kamera/bildirim
+                    veya Google ayarlarından reklam kişiselleştirme) geri çekme hakkına sahipsiniz.
+                </p>
+
+                <h2>8. Politika Değişiklikleri</h2>
+                <p>
+                    Bu politika uygulama güncellemeleri veya yasal gereklilikler nedeniyle zaman zaman güncellenebilir.
+                    Güncel sürüm “Son güncelleme” tarihiyle birlikte bu sayfada yayınlanır.
+                </p>
+
+                <h2>9. İletişim</h2>
+                <p>
+                    Gizlilik ile ilgili soru ve talepleriniz için:<br>
+                    <strong>Hastürk Software</strong><br>
+                    E-posta: <a href="mailto:mustafahasturk@protonmail.com">mustafahasturk@protonmail.com</a>
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>&copy; 2026 Hastürk Software &middot; <code>com.vakitlerpro</code></div>
+            <div class="footer-links">
+                <a href="../"><span data-lang-block="en">Overview</span><span data-lang-block="tr">Genel Bakış</span></a>
+                <a href="../terms/"><span data-lang-block="en">Terms</span><span data-lang-block="tr">Koşullar</span></a>
+                <a href="../delete-account/"><span data-lang-block="en">Delete Account</span><span data-lang-block="tr">Hesap Silme</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var KEY = "vakitlerpro_lang";
+            function apply(lang) {
+                var valid = lang === "tr" ? "tr" : "en";
+                document.body.classList.remove("lang-en", "lang-tr");
+                document.body.classList.add("lang-" + valid);
+                document.documentElement.lang = valid;
+                document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+                    btn.classList.toggle("active", btn.getAttribute("data-set-lang") === valid);
+                });
+            }
+            var params = new URLSearchParams(window.location.search);
+            var initial = params.get("lang") || localStorage.getItem(KEY) || ((navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en");
+            apply(initial);
+            document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var lang = btn.getAttribute("data-set-lang");
+                    localStorage.setItem(KEY, lang);
+                    apply(lang);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
